@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cu page</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+    <!--Header-->
+    <header>
+        <h1>CHRISTIAN UNION MEMBERSHIP PLATFORM</h1>
+        <div class="end">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact Us</a>
+        </div>
+    </header>
+
+    <!--About Us section-->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>Karatina Christian union platform is a platform where new believers
+            details are placed so as to track their progress during this
+            journey.
+        </p>
+    </section>
+
+    <!--contact us-->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Hello our new member we are proud of you joining us. You can contact us using
+            the following numbers for welfare support: 0700000000 and 0111000000. For prayer support
+            contact us on: 0789000000. If you have any issue please contact us on: 0755545454.
+        </p>
+    </section>
+
+    <!--new believers form-->
+    <section class="section">
+        <h2>BELIEVERS FORM</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" name="name" placeholder="Enter your Name" required><br><br>
+            <label for="address">Email Address:</label>
+            <input type="email" name="address" placeholder="Enter your Email Address" required><br><br>
+            <label for="password">Password:</label>
+            <input type="password" name="password" placeholder="Enter your Password" required><br><br>
+            <label for="Gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio"  id="female" name="gender" value="female">
+            <label for="female">Female</label><br><br>
+            <label for="birthday">Date of Birth</label>
+            <input type="date" name="birthday"required><br><br>
+            <label for="county">Regions:</label>
+            <select name="Regions">
+                <option value="none">None</option>
+                <option value="nwet">NWET</option>
+                <option value="pwet">PWET</option>
+                <option value="gret">GRET</option>
+            </select><br><br>
+            <label for="activities">Select any department you would like to join:</label>
+            <input type="checkbox" id="media" name="activities" value="media">
+            <label for="media">Media Department</label>&nbsp;
+            <input type="checkbox" id="music" name="activities" value="music">
+            <label for="music">Music Department</label>&nbsp;
+            <input type="checkbox" id="welfare" name="activities" value="welfare">
+            <label for="welfare">Welfare Department</label><br><br>
+            <button type="submit">SUBMIT</button>
+        </form>
+    </section>
+
+    <!--Footer-->
+    <footer>
+    <p>&copy;&nbsp;2025 Karu Cu Membership Platform. All rights reserved.</p>
+    </footer>
+    <marquee><p>Welcome our new member we are proud of you for
+        making such a bold step to join us.</p></marquee>
+</body>
+</html>

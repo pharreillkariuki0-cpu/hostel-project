@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmers page</title>
+    <link rel="stylesheet" href="farm.css">
+</head>
+<body>
+    <div class="Home" id="Home">
+    <img src="../pex.jpg" alt="Farm bid logo" height="150px" width="1300px">
+    </div>
+    <nav class="nav-container">
+        <ul class="list">
+            <li class="Home"><a href="https://farmbid.africa">Home</a></li>
+            <li class="About us"><a href="#">About us</a></li>
+            <li class="Contact us"><a href="#">Contact us</a></li>
+        </ul>
+    </nav>
+    <h2>Famers Details</h2>
+    <p>Please fill the form</p>
+    <form action="">
+        <label for="name">Full Name:</label>
+        <input type="text" name="name" placeholder="Enter your Full Name"><br><br>
+        <label for="email">Email Address:</label>
+        <input type="email" name="email" placeholder="Enter your Email Address"required><br><br>
+        <label for="password">Password:</label>
+        <input type="password" name="password" placeholder="Enter your Password"><br><br>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+        <label for="birthday">Date of Birth</label>
+        <input type="date" name="birthday" required><br><br>
+        <label for="quiz">Have you ever used our platform before:</label>
+        <input type="checkbox" id="yes" name="quiz" value="yes">
+        <label for="yes">Yes</label>
+        <input type="checkbox" id="no" name="quiz" value="no">
+        <label for="no">No</label><br><br>
+        <label for="county">County:</label>
+        <select name="county">
+            <option value="None">None</option>
+            <option value="Nrb">Nairobi</option>
+            <option value="Nkr">Nakuru</option>
+            <option value="Momb">Mombasa</option>
+            <option value="othrs">Others</option>
+        </select>
+    </form><br><br>
+    <button type="submit">SUBMIT</button>
+</body>
+</html>

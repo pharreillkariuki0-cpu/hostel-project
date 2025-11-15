@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calc page</title>
+    <style>
+        .container{
+            background: linear-gradient(45deg, green,black);
+            padding: 40px;
+            border-radius: 30px;
+            max-width: 300px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            box-shadow: 4px 4px 8px hsla(0,0%,0%,0.4), -4px -4px 8px hsla(0,0%,0%,0.4);
+            position: relative;
+            top: 100px;
+        }
+        .answer{
+            background-color: hsl(0,0%,80%);
+            font-size: 1.3rem;
+            padding: 5px, 10px;
+            display: none;
+            border-radius: 10px;
+        }
+        input{
+            width: 75%;
+            height:30px;
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+            margin: auto;
+        }
+        input::placeholder{
+            font-size: 1.1rem;
+            background: linear-gradient(45deg, green,black);
+            color: transparent;
+            background-clip: text;
+        }
+        .buttons{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2px;
+        }
+        h2{
+            color:white;
+            text-align: center;
+            margin: 5px;
+        }
+        button{
+            padding: 5px;
+            font-size: 1.3rem;
+            border: none;
+            border-radius: 10px;
+        }
+        button:hover{
+            background-color: hsl(0,0%,80%);
+            cursor: pointer;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+<div class='container'>
+    <h2>Simple Arithmetic Calculator</h2>
+    <label for="first">First Number:</label>
+    <input type="numbers" id="firstNum" placeholder="First Number"><br>
+    <label for="second">Second Number:</label>
+    <input type="numbers" id="secondNum" placeholder="Second Number"><br>
+    <div class="answer"></div>
+    <div class="buttons">
+        <button class="add">+</button>
+        <button class="sub">-</button>
+        <button class="mult">*</button>
+        <button class="div">/</button>
+    </div>
+</div>
+<script>
+    let firstNum = document.getElementById('firstNum');
+    let secondNum = document.getElementById('secondNum');
+    let answer2 = document.querySelector('.answer');
+    let add = document.querySelector('.add');
+    let sub = document.querySelector('.sub');
+    let mult = document.querySelector('.mult');
+    let div = document.querySelector('.div');
+
+    add.addEventListener('click', () => {
+        mathOperator('+');
+    });
+    sub.addEventListener('click', () => {
+        mathOperator('-');
+    });
+    mult.addEventListener('click', () => {
+        mathOperator('*');
+    })
+    div.addEventListener('click', () => {
+        mathOperator('/');
+    });
+
+    function mathOperator(operator){
+        let answer;
+        let value1 = firstNum.value.trim();
+        let value2 = secondNum.value.trim();
+        let error;
+
+        if(value1 === '' || value2 === ''){
+            error = 'Enter both numbers'
+            answer2.innerHTML = error
+            answer2.style.display = 'block'
+        } else {
+            num1 = parseFloat(value1);
+            num2 = parseFloat(value2);
+
+            if(operator === '+'){
+                answer = num1 + num2;
+            } else if(operator === '-'){
+                answer = num1 - num2;
+            } else if(operator === '*'){
+                answer = num1 * num2;
+            } else if(operator === '/'){
+                if(num2 === 0){
+                    answer2.innerHTML = 'Cannot divide by zero'
+                    answer2.style.display = 'block'
+                }else{
+                answer = num1 / num2
+                }
+            } else{
+                answer = 'Invalid Operator'
+            } if(answer){
+                answer2.innerHTML = answer
+                answer2.style.display = 'block'
+            }
+        }
+    }
+</script>
+</body>
+</html>

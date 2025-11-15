@@ -1,0 +1,53 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: green;
+    max-height: 9.75rem;
+    padding: 0 10px;
+    font-size: 1.2rem;
+}
+
+.list-items,.last-item{
+    color: yellow;
+}
+
+.last-item:hover,.list-items:hover{
+    background-color: red;
+}
+
+/* .list-items:hover{
+    background-color: red;
+} */
+
+.grid-container{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    align-items:center;
+    background-color: aquamarine;
+    padding:0 10px;
+    max-height: 7.75rem;
+    font-size: 1.2rem;
+}
+
+.Logo{
+    float:left;
+    background-color: aquamarine;
+}
+.button{
+    float: right;
+    background-color: blue;
+    color: #ffffff;
+    height: 36px;
+    width: 74px;
+    border: 1px solid red;
+    border-radius: 18px;
+}
+
+button:hover{
+background-color: red;
+}
+.container a{
+    text-decoration: none;
+}

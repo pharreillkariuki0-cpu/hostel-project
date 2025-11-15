@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session Storage</title>
+</head>
+<body>
+   <h1>Session Storage Example</h1> 
+   <button onclick="setSessionData()">Set Session Data</button>
+   <button onclick="getSessionData()">Get Session Data</button>
+   <button onclick="clearSessionData()">Clear Session Data</button>
+   <button onclick="getSessionLength()">Get Session Length</button>
+   <button onclick="getSessionKey(1)">Get Session Data by index</button>
+
+   <div id="output"></div>
+
+   <script>
+    //Function to set data in Session Storage
+    function setSessionData() {
+        sessionStorage.setItem("username", "JohnDoe");
+        sessionStorage,setItem("pereference", JSON.stringify({
+            theme: "dark",lang: "en"
+        }))
+    }
+
+    //Function to retrieve data from Session Storage
+    function getSessionData() {
+        let username = sessionStorage.getItem("username");
+        let preference = JSON.parse(sessionStorage.getItem("preferences"));
+
+        document.getElementById("output").textContent=
+        "Username:" + username + ",Preference:" + JSON.stringify(preferences);
+    }
+
+    //Function to clear all data from Session Storage
+    function clearSessionData() {
+        sessionStorage.clear();document.getElementById("output")
+        .textContent = "Session Storage data cleared.";
+    }
+
+    //Function to get the length of Session Storage
+    function getSessionLength() {
+        let Length = sessionStorage.length;
+        document.getElementById("output").textContent = "Session Storage length:"
+        +length;
+    }
+
+    //Function to get Session Storage data by index function
+    function getSessionKey(index) {
+        let key = sessionStorage.key(index);
+        let value = sessionStorage.getItem(key);
+        document.getElementById("output").textContent = 
+        "Key at index" + index + ":" + key + ",Value:" + value;
+    }
+   </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        table, th, td{
+            border: 1px solid black;
+            border-collapse: collapse;
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pharreill Kariuki</h1>
+    <p style="color: yellow">My name is Pharreill Kariuki a student at Karatina University
+        pursuing bachelor<br>of science in information Technology.</p>
+        <h2>My Favourite Subjects</h2>
+        <ol>
+            <li>Information Technology.</li>
+            <li>Calculus 1.</li>
+            <li>Electronics.</li>
+        </ol>
+        <h2>My Hobbies</h2>
+        <ul>
+            <li>Playing chess.</li>
+            <li>Coding.</li>
+            <li>Playing basketball.</li>
+        </ul>
+        <h2></h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Lecturer</th>
+                <th>Day</th>
+            </tr>
+            <tr>
+                <td>BIT 110</td>
+                <td>Madam Vancy Kebut</td>
+                <td>Monday</td>
+            </tr>
+            <tr>
+                <td>MAT 115</td>
+                <td>Mr.Patrick Kimani</td>
+                <td>Wednesday</td>
+            </tr>
+            <tr>
+                <td>BIT 111</td>
+                <td>Mr.T.Njoroge</td>
+                <td>Friday</td>
+            </tr>
+        </table><br><br>
+        <!--Form-->
+        <h2 class="h2-button">Student Details Form</h2>
+        <form action="">
+            <label for="name">Full Name:</label>
+            <input type="text" name="name" placeholder="Enter your Full Name"><br><br>
+            <label for="email">Email Address:</label>
+            <input type="email" name="email" placeholder="Enter your Email Address"required><br><br>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </form><br><br>
+        <button type="submit">SUBMIT</button>
+</body>
+</html>

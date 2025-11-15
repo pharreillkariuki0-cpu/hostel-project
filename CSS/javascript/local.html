@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            border: 2px solid black;
+            background-color: green;
+            color: white;
+            margin: auto;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+        .box{
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Web Dev Community</div>
+    <script>
+        //This is like a box filled with items
+        localStorage.setItem("name","Web Dev");
+        localStorage.setItem("color","green");
+        //This items have overwritten the above items if you want them not to overwrite the above items change their name
+        localStorage.setItem("name","WD Community")
+        localStorage.setItem("color","blue");
+        //This is getting the items from the box
+        let name=localStorage.getItem("name");
+        console.log("This is -",name);
+        let color= localStorage.getItem("color");
+        console.log("value of color is - ",color);
+        document.querySelector('.box').style.backgroundColor = color;
+        let key1 = localStorage.key (1);
+        //This is finding the number of items in box
+        let items = localStorage.length;
+        console.log("Total no number of items is",items);
+        //Removing an item from the container
+       // localStorage.removeItem("color");
+        items = localStorage.length;
+        console.log("After removal, total number of items is",items);
+        //This is removing all the items from the local storage no items will be in the localStorage
+       localStorage.clear();
+        console.log("After clearing all items, total items:",localStorage.length);
+    </script>
+</body>
+</html>

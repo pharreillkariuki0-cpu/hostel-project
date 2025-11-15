@@ -1,0 +1,183 @@
+<!--
+🧮 Assignment: Simple Arithmetic Calculator
+Build a web-based, four-function calculator that performs basic math operations using JavaScript variables, events, and conditional logic.
+I. User Interface (HTML & CSS)
+Your calculator interface must include:
+Two Input Fields: One for the first number and one for the second number.
+Four Buttons: Labeled +, -, *, and /.
+Result Display: A single area to output the calculated answer or an error message.
+Styling: Use CSS to make the interface clear and usable.
+II. Core JavaScript Logic
+Your JavaScript must connect the interface elements and perform the following:
+Event Handling: Attach a click event listener to each of the four operator buttons.
+Variables: When a button is clicked, immediately store the two input values in JavaScript variables.
+Calculation: Execute the correct arithmetic operation based on the button pressed.
+Output: Display the final result in the designated HTML area.
+III. Required Conditional Logic (Error Handling)
+Implement conditional statements (if/else) to handle two critical errors:
+Empty Input: If either number input is empty, display the message: "Error: Enter both numbers."
+Division by Zero: If the user attempts to divide by zero, display the message: "Error: Cannot divide by zero."
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container{
+        background: linear-gradient(45deg, green, black);
+        padding: 40px;
+        border-radius: 30px;
+        max-width: 300px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        box-shadow: 4px 4px 8px hsla(0, 0%, 0%, 0.4), -4px -4px 8px hsla(0, 0%, 0%, 0.4);
+        position: relative;
+        top: 100px;
+
+
+    }
+
+    .answer{
+         background-color: hsl(0, 0%, 80%);
+         font-size: 1.3rem;
+         padding: 5px 10px;
+         display: none;
+         border-radius: 10px;
+    }
+
+    input{
+        width: 75%;
+        height: 30px;
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        margin: auto;
+    }
+    input::placeholder{
+        font-size: 1.1rem;
+        background: linear-gradient(45deg, green, black);
+        color: transparent;
+        background-clip: text;
+    }
+
+    .buttons{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2px;
+    }
+
+    h1{
+        color: white;
+        text-align: center;
+        margin: 5px;
+    }
+
+    .button{
+        padding: 5px;
+        font-size: 1.3rem;
+        border: none;
+        border-radius: 10px;
+    }
+
+    .button:hover{
+        background-color: hsl(0, 0%, 80%);
+        cursor: pointer;
+        transform: translateY(-2px);
+    }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My Calculator</h1>
+        <input placeholder="first num" id="first" type="text" /><br>
+        <input placeholder="second num" id="second" type="text"/><br>
+        <div class="answer"></div>
+        <div class="buttons">
+        <button class="button add">+</button>
+        <button class="button sub">-</button>
+        <button class="button mult">x</button>
+        <button class="button div">/</button>
+        </div>
+
+    </div>
+    <script>
+    let firstNum = document.getElementById('first');
+    let secondNum = document.getElementById('second')
+    let answer2 = document.querySelector('.answer')
+    let add = document.querySelector('.add')
+    let sub = document.querySelector('.sub')
+    let mult = document.querySelector('.mult')
+    let div = document.querySelector('.div')
+    
+    add.addEventListener('click', () => {
+        mathOperation('+')
+    })
+    sub.addEventListener('click', () => {
+        mathOperation('-')
+    })
+    mult.addEventListener('click', () => {
+        mathOperation('x')
+    })
+    div.addEventListener('click', () => {
+        mathOperation('/')
+    })
+    
+
+    function mathOperation(operater){
+    let answer;
+    let value1 = firstNum.value.trim();
+    let value2 = secondNum.value.trim();
+    let error;
+    //let numbers = /^-?\d+$/
+    
+
+
+     // blank validation
+    if( value1 === '' || value2 === ''){
+      error = 'Enter both numbers'
+      answer2.innerHTML = error
+      answer2.style.display = 'block'
+    }
+    /*else if(numbers.test(value1) === false && numbers.test(value2) === false){
+      error = 'Enter a number'
+      answer2.innerHTML = error
+      console.log(error)
+    }*/
+    
+    else{
+   
+     value1 = parseFloat(firstNum.value);
+     value2 = parseFloat(secondNum.value);
+     
+     
+    if(operater === '+'){
+      answer = value1 + value2
+    }else if(operater === '-'){
+        answer = value1 - value2
+    }else if(operater === 'x'){
+        answer = value1 * value2
+    }else if(operater === "/"){
+        answer = value1 / value2
+    }else{
+        answer = 'invalid operator'
+    }
+    
+    if(answer){
+     answer2.innerHTML = answer;
+     answer2.style.display = 'block'
+    }
+    
+    }
+
+    }
+   
+    </script>
+</body>
+</html>

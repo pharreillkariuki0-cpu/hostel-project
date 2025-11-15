@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class='container'>
+    <h2>Simple Arithmetic Calculator</h2>
+    <label for="first">First Number:</label>
+    <input type="numbers" id="firstNum" placeholder="First Number"><br>
+    <label for="second">Second Number:</label>
+    <input type="numbers" id="secondNum" placeholder="Second Number"><br>
+    <div class="answer"></div>
+    <div class="buttons">
+        <button class="add">+</button>
+        <button class="sub">-</button>
+        <button class="mult">*</button>
+        <button class="div">/</button>
+    </div>
+</div>
+<script>
+    let firstNum = document.getElementById('firstNum');
+    let secondNum = document.getElementById('secondNum');
+    let answer2 = document.querySelector('.answer');
+    let add = document.querySelector('.add');
+    let sub = document.querySelector('.sub');
+    let mult = document.querySelector('.mult');
+    let div = document.querySelector('.div');
+
+    add.addEventListener('click', () => {
+        mathOperator ('+');
+    });
+    sub.addEventListener('click', () => {
+        mathOperator ('-');
+    });
+    mult.addEventListener('click', () => {
+        mathOperator ('*');
+    });
+    div.addEventListener('click', () => {
+        mathOperator ('/');
+    });
+</script>
+</body>
+</html>

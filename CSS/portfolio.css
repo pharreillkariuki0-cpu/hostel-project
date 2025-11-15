@@ -1,0 +1,33 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+.nav-list{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    padding: 15px 30px;
+}
+
+.logo{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.list{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.list a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.35;
+}
+
+.list a:hover{
+    color: #00dcd0;
+}

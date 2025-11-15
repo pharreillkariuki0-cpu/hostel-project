@@ -1,0 +1,67 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(10,150px);
+    grid-gap: 20px;
+    height: 300px;
+    overflow-x: scroll;
+    top: 60px;
+    position: relative;
+}
+
+.container p{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.nav{
+    background-color: blue;
+    height: 50px;
+    width: 100%;
+    position:fixed;
+    z-index: 2;
+}
+
+.main{
+    background-color: black;
+    width: 100%;
+    height: 100rem;
+    margin-top: 60px;
+    position: relative;
+    padding: 50px;
+}
+
+.notification-div{
+    width: 300px;
+    position: relative;
+}
+
+.notification-button{
+    width: 100%;
+    background: linear-gradient(90deg, red,blue);
+    padding: 1px;
+    color: white;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+}
+
+.notification-div p{
+    background-color: blue;
+    color: white;
+    position: absolute;
+    top: -9px;
+    right: -9px;
+    font-size: 1.1rem;
+    padding: 1px 3px;
+    border-radius: 50%;
+    border:  2px solid black
+}

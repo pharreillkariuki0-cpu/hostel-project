@@ -1,0 +1,50 @@
+form{
+    background-color: aquamarine;
+    color:blue;
+    font-size: large;
+}
+button{
+    background-color: brown;
+    color: white;
+    cursor: pointer;
+    height: 36px;
+    width: 90px;
+    border-radius: 18px;
+    font-family: courier;
+    font-size: 15px;
+    margin: 15px;
+    border: 1px solid aquamarine;
+    transition: background-color 1s ease;
+    transition: transform 1s ease;
+}
+
+button:hover{
+    background-color:aquamarine;
+    color: red;
+    font-weight: bold;
+    transform: scale(1.5)
+}
+
+button:active{
+    background-color: green;
+}
+
+body{
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    Align-items: center;
+    min-height: 100vh;
+}
+
+.h2-button{
+    color: yellow;
+}
+
+h2{
+    color:aquamarine
+}
+
+h1{
+    color:red
+}
