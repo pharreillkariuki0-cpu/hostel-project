@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karu hostels</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        margin-top: 0;
+    }
+nav{
+    background-color:green;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width:100%;
+    font-size: 1.3rem;
+    position: fixed;
+    z-index: 2;
+}
+img{
+    width:200px;
+}
+.container{
+    background-color: #ffffff;
+    display:grid;
+    grid-template-columns:repeat(4,325px);
+    row-gap:5px;
+    column-gap:10px;
+    position: relative;
+    top:70px; 
+}
+.hostels{
+    background-color:rgb(233, 218, 218);
+    color:rgb(8, 8, 8);
+    height:400px;
+    padding: 10px;
+    text-align:center;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+footer{
+    background-color: white;
+    color: black;
+    position: relative;
+    margin-top: 70px;
+    text-align: center;
+    padding: 2px;
+}
+button{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    background-color: green;
+    color: transparent;
+    background-clip:text;
+}
+button:hover{
+    transform: scale(1.1);
+}
+</style>
+<body>
+        <nav>KARU Hostels Booking</nav>
+        <div class="container">
+            <div class="hostels">
+                <img src="images (1).jpeg ">
+            <p>Name: SafeStay Hostels</p>
+            <p>location:DIMPLES</p>
+            <P>Price: 8,000/=</P>
+            <button class="select">Book</button>
+            </div>
+            <div class="hostels">
+                <img src="images (2).jpeg">
+            <p>Name: Izzie Place Hostels</p>
+            <p>location:DIMPLES</p>
+            <P>Price: 8,500/=</P>
+            <button class="select">Book</button>
+            </div>
+            <div class="hostels">
+                <img src="images (3).jpeg">
+            <p>Name: Dimples Hostels</p>
+            <p>location: DIMPLES</p>
+            <P>Price: 6,000/=</P>
+            <button class="select">Book</button>
+            </div>
+            <div class="hostels">
+                <img src="images (4).jpeg">
+            <p>Name: Ebenezza Hostels</p>
+            <p>location: G-TOWN</p>
+            <P>Price: 5,000/=</P>
+            <button class="select">Book</button>
+            </div>
+            <div class="hostels">
+            <img src="bedsitter 1.jpg" height="225px">
+            <p>Name: Java Hostels</p>
+            <p>location: 1KM</p>
+            <P>Price: 7,300/=</P>
+            <button class="select">Book</button>
+            </div>
+            <div class="hostels">
+                <img src="bedsitter 2.jpg" height="225px">
+            <p>Name: Shalom Hostels</p>
+            <p>location: 3KM</p>
+            <P>Price: 4,000/=</P>
+            <button class="select">Book</button>
+            </div>
+            <div class="hostels">
+                <img src="bedsitter 3.jpg" height="225px">
+            <p>Name: Shalom Hostels</p>
+            <p>location: 3KM</p>
+            <P>Price: 4,000/=</P>
+            <button class="select">Book</button>
+            </div>
+            <div class="hostels">
+                <img src="bedsitter 4.jpg" height="225px">
+            <p>Name: Shalom Hostels</p>
+            <p>location: 3KM</p>
+            <P>Price: 4,000/=</P>
+            <button class="select">Book</button>
+            </div>
+        </div>
+        <footer>
+            <p>&copy; &nbsp;2025 KARU Hostels. All rights reserved</p>
+        </footer>
+        <script>
+            let select= document.querySelectorAll('.select');
+
+            select.forEach((button, index) => {
+                button.addEventListener('click', () => {
+                    button.innerHTML = 'already booked'
+                    button.style.color = 'red'
+                    alert('Booked successfully, you are now a tenant')
+                    
+                })
+            })
+       /*
+            select.addEventListener('click',() => {
+                alert('Selected successfully, you are now a tenant.')
+            }) */
+        </script>
+</body>
+</html>
